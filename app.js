@@ -6,8 +6,8 @@
 /* jshint esversion: 6 */
 /* global STANDARDS, REQ_CIFRADO */
 
-const APP_VERSION = '2.1.1';
-const APP_NOVEDAD = 'Se puede instalar como app en Android con su icono.';
+const APP_VERSION = '2.1.2';
+const APP_NOVEDAD = 'Icono nuevo, más limpio y centrado, sin el marco azul.';
 
 'use strict';
 
