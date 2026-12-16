@@ -6,8 +6,8 @@
 /* jshint esversion: 6 */
 /* global STANDARDS, REQ_CIFRADO */
 
-const APP_VERSION = '2.1';
-const APP_NOVEDAD = 'El acceso a los <em>Requisitos de Evaluación</em> (reservado a evaluadores de la ACSA) está ahora en una pestaña plegable dentro de cada estándar.';
+const APP_VERSION = '2.1.1';
+const APP_NOVEDAD = 'Se puede instalar como app en Android con su icono.';
 
 'use strict';
 
